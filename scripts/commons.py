@@ -6,7 +6,7 @@
 라이선스: CC BY·CC BY-SA·CC0·Public domain만 쓰고, 푸터에 저작자·라이선스·링크를 남길 것(CC BY-SA는 같은 조건).
 """
 import json, os, re, sys, urllib.parse, urllib.request
-UA = {'User-Agent': 'HnH-research/1.0 (gurbsl12@naver.com)'}
+UA = {'User-Agent': 'site-research/1.0'}
 API = 'https://commons.wikimedia.org/w/api.php?'
 
 def call(params):
